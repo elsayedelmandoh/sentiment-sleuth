@@ -17,6 +17,7 @@ sdk_version: 1.55.0
 
 [![github](https://img.shields.io/badge/GitHub-sentiment__sleuth-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/elsayedelmandoh/sentiment-sleuth)
 [![huggingface](https://img.shields.io/badge/Space-Hugging%20Face-yellow?style=for-the-badge&logo=huggingface&logoColor=black)](https://elsayedelmandoh-sentiment-sleuth.hf.space)
+[![linkedin-post](https://img.shields.io/badge/LinkedIn%20Post-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/posts/elsayed-elmandoh-b5849a1b8_is-traditionalmachine-learning-still-alive-activity-7437442139942240256-1PiS?utm_source=share&utm_medium=member_desktop&rcm=ACoAADKeEvQBHt4xOmwiQTXdmYQjiJS81WuE3sc)
 
 <p align="center">
   <img src="docs/02_results/pos_results.png" alt="Sentiment Sleuth — pos results" width="45%">
