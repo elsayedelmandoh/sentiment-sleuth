@@ -172,4 +172,4 @@ Please include reproducible steps and, if applicable, updated notebooks or scrip
 
 ## Author
 
-elsayed elmandoh - NLP/LLM Engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
+Elsayed Elmandoh - NLP/LLM Engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
