@@ -171,11 +171,7 @@ Contributions are welcome! If you'd like to improve this project, please follow 
 Please include reproducible steps and, if applicable, updated notebooks or scripts to regenerate models.
 
 ## Author
-Elsayed Elmandoh - NLP Engineer  
-* Connect on LinkedIn & X [Linktree](https://linktr.ee/elsayedelmandoh)
 
-Mohamed Kamal - Senior Data Scientist
-* Connect on [LinkedIn](https://www.linkedin.com/in/mohamed-kamal-has/?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+developed by
 
-Mahmoud Magdy - Information Security Engineer
-* Connect on [LinkedIn](https://www.linkedin.com/in/mahmoud-magdy-raouf-8b62003a7/)
+* elsayed elmandoh - nlp/llm engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
