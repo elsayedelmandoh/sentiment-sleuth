@@ -16,6 +16,7 @@ sdk_version: 1.55.0
 # Sentiment Sleuth
 
 Demo: https://elsayedelmandoh-sentiment-sleuth.hf.space
+
 LinkedIn write-up: https://www.linkedin.com/posts/elsayed-elmandoh-b5849a1b8_is-traditionalmachine-learning-still-alive-activity-7437442139942240256-1PiS?utm_source=share&utm_medium=member_desktop&rcm=ACoAADKeEvQBHt4xOmwiQTXdmYQjiJS81WuE3sc
 
 <p align="center">
